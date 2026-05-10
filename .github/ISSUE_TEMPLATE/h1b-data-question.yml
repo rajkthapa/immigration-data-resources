@@ -1,0 +1,41 @@
+name: H-1B data question
+description: Ask a research question about H-1B salary, employer, job title, or location data.
+title: "[H-1B]: "
+labels: ["h1b", "data-question"]
+body:
+  - type: markdown
+    attributes:
+      value: "Use this for general H-1B data research. Do not include private immigration documents or personal identifiers."
+  - type: input
+    id: employer
+    attributes:
+      label: Employer
+      description: Company or employer name, if relevant.
+      placeholder: "Example: Google LLC"
+  - type: input
+    id: job_title
+    attributes:
+      label: Job title
+      placeholder: "Example: Software Engineer"
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: "Example: Austin, TX"
+  - type: input
+    id: year
+    attributes:
+      label: Filing year
+      placeholder: "Example: 2026"
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to compare, verify, or understand?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources checked
+      description: Add links to H1B Data Hub, DOL data, or other official sources you checked.

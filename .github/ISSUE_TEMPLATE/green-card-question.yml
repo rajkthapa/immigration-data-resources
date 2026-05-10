@@ -1,0 +1,43 @@
+name: Green card or visa bulletin question
+description: Ask a research question about priority dates, categories, processing times, or official sources.
+title: "[Green Card]: "
+labels: ["green-card", "data-question"]
+body:
+  - type: markdown
+    attributes:
+      value: "Use this for public research questions only. Do not include receipt numbers, A-numbers, passport numbers, or private case documents."
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: "Example: EB-2, EB-3, F2A"
+  - type: input
+    id: country
+    attributes:
+      label: Country of chargeability
+      placeholder: "Example: India"
+  - type: input
+    id: priority_date
+    attributes:
+      label: Priority date
+      placeholder: "Example: 2018-06-15"
+  - type: dropdown
+    id: bulletin_table
+    attributes:
+      label: Visa Bulletin table
+      options:
+        - Final Action Dates
+        - Dates for Filing
+        - Not sure
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to verify or understand?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources checked
+      description: Add links to GreenCardTracker, USCIS, State Department, or other official sources you checked.

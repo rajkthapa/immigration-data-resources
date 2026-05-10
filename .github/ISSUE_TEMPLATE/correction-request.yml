@@ -1,0 +1,33 @@
+name: Correction request
+description: Report unclear, outdated, or incorrect information.
+title: "[Correction]: "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or file
+      description: Link to the page, file, or issue with the possible error.
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What looks wrong?
+      description: Quote or summarize the specific sentence, data point, or missing context.
+    validations:
+      required: true
+  - type: textarea
+    id: official_source
+    attributes:
+      label: Official source
+      description: Link to USCIS, Department of Labor, Department of State, Federal Register, or another primary source.
+    validations:
+      required: true
+  - type: input
+    id: checked_date
+    attributes:
+      label: Date checked
+      placeholder: "Example: 2026-05-09"
+    validations:
+      required: true
